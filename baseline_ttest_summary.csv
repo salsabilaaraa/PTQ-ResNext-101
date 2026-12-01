@@ -1,0 +1,4 @@
+Comparison,AUC,Accuracy,Precision,Recall,F1
+ResNet-50 vs ResNet-101,p=0.853 (not significant),p=0.649 (not significant),p=0.363 (not significant),p=0.403 (not significant),p=0.809 (not significant)
+ResNet-50 vs ResNeXt-101,p=0.238 (not significant),p=0.561 (not significant),p=0.721 (not significant),p=0.894 (not significant),p=0.560 (not significant)
+ResNet-101 vs ResNeXt-101,p=0.420 (not significant),p=0.840 (not significant),p=0.241 (not significant),p=0.218 (not significant),p=0.931 (not significant)

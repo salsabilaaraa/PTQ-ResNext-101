@@ -1,0 +1,21 @@
+{
+  "best_model_key": "resnext101_32x8d",
+  "threshold_source": "oof_5fold_gmean",
+  "winning_metric": "gmean",
+  "best_threshold": 0.56,
+  "oof_auc": 0.960669411888924,
+  "gmean": {
+    "threshold": 0.56,
+    "G-Mean": 0.9057140241205417,
+    "Sensitivity": 0.8710801393728222,
+    "Specificity": 0.9417249417249417,
+    "Precision": 0.9090909090909091,
+    "Accuracy": 0.9134078212290503
+  },
+  "jstat_reference": {
+    "threshold": 0.56,
+    "J-Stat": 0.8128050810977641,
+    "Sensitivity": 0.8710801393728222,
+    "Specificity": 0.9417249417249417
+  }
+}

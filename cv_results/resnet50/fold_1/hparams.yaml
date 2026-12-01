@@ -1,0 +1,8 @@
+backbone_lr_factor: 0.2
+dropout: 0.5
+label_smoothing: 0.1
+lr: 0.0003
+model_name: resnet50
+pos_weight: 1.502183406113537
+scheduler_patience: 5
+weight_decay: 0.0003

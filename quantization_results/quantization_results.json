@@ -1,0 +1,54 @@
+{
+  "model_key": "resnext101_32x8d",
+  "test_samples": 179,
+  "calibration_samples": 300,
+  "latency_type": "PURE MODEL LATENCY (cached batches in RAM)",
+  "threshold": 0.56,
+  "fp32": {
+    "size_mb": 331.91,
+    "compression_ratio": 1.0,
+    "peak_mem_mb": 0.29,
+    "latency_ms_per_img": 446.38,
+    "metrics": {
+      "AUC": 0.9909,
+      "Accuracy": 0.9553,
+      "Precision": 0.9571,
+      "Recall": 0.9306,
+      "F1": 0.9437
+    }
+  },
+  "dynamic_int8": {
+    "size_mb": 331.91,
+    "size_reduction_pct": 0.0,
+    "compression_ratio": 1.0,
+    "peak_mem_mb": 0.15,
+    "mem_saving_pct": 49.8,
+    "latency_ms_per_img": 447.56,
+    "speedup": 1.0,
+    "metrics": {
+      "AUC": 0.991,
+      "Accuracy": 0.9553,
+      "Precision": 0.9571,
+      "Recall": 0.9306,
+      "F1": 0.9437
+    },
+    "note": "Hanya nn.Linear dikuantisasi; Conv2d tidak."
+  },
+  "static_int8": {
+    "size_mb": 84.71,
+    "size_reduction_pct": 74.5,
+    "compression_ratio": 3.92,
+    "peak_mem_mb": 0.15,
+    "mem_saving_pct": 50.0,
+    "latency_ms_per_img": 172.3,
+    "speedup": 2.59,
+    "metrics": {
+      "AUC": 0.9838,
+      "Accuracy": 0.9385,
+      "Precision": 0.9296,
+      "Recall": 0.9167,
+      "F1": 0.9231
+    },
+    "calibration_set": "trainval subset (no test leakage)"
+  }
+}

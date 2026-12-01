@@ -1,0 +1,16 @@
+Comparison,Metric,t_stat,p_value,Significant (α=0.05)
+ResNet-50 vs ResNet-101,AUC,-0.198,0.853,False
+ResNet-50 vs ResNet-101,Accuracy,-0.492,0.6487,False
+ResNet-50 vs ResNet-101,Precision,-1.026,0.3628,False
+ResNet-50 vs ResNet-101,Recall,0.935,0.4028,False
+ResNet-50 vs ResNet-101,F1,-0.258,0.8093,False
+ResNet-50 vs ResNeXt-101,AUC,-1.386,0.2381,False
+ResNet-50 vs ResNeXt-101,Accuracy,-0.632,0.5614,False
+ResNet-50 vs ResNeXt-101,Precision,-0.383,0.7211,False
+ResNet-50 vs ResNeXt-101,Recall,-0.143,0.8935,False
+ResNet-50 vs ResNeXt-101,F1,-0.635,0.56,False
+ResNet-101 vs ResNeXt-101,AUC,-0.897,0.4204,False
+ResNet-101 vs ResNeXt-101,Accuracy,0.215,0.8401,False
+ResNet-101 vs ResNeXt-101,Precision,1.374,0.2414,False
+ResNet-101 vs ResNeXt-101,Recall,-1.459,0.2182,False
+ResNet-101 vs ResNeXt-101,F1,-0.092,0.9308,False

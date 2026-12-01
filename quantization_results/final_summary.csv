@@ -1,0 +1,4 @@
+Variant,Role,Threshold,Size (MB),Size Reduction,Compression Ratio,Peak Mem (MB),Mem Saving,Pure Latency (ms/img),Speedup,AUC,Accuracy,Precision,Recall,F1
+FP32 (Baseline),Main baseline,0.56,331.91,—,1.00x,0.29,—,446.38,1.00x,0.9909,0.9553,0.9571,0.9306,0.9437
+Dynamic-Range INT8,Reference (Linear only),0.56,331.91,0.0%,1.00x,0.15,49.8%,447.56,1.00x,0.9910,0.9553,0.9571,0.9306,0.9437
+Static INT8,Main PTQ result,0.56,84.71,74.5%,3.92x,0.15,50.0%,172.30,2.59x,0.9838,0.9385,0.9296,0.9167,0.9231

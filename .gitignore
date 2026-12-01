@@ -1,0 +1,22 @@
+# Model weights and checkpoints (too large for GitHub)
+*.ckpt
+*.pth
+*.pt
+
+# Dataset images
+Dataset/
+*.bmp
+*.jpg
+*.jpeg
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+tmp/
+oof_preds/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

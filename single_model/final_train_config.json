@@ -1,0 +1,21 @@
+{
+  "best_model_key": "resnext101_32x8d",
+  "best_epochs_cv": [
+    28,
+    23,
+    24,
+    26,
+    20
+  ],
+  "mean_best_epoch": 24,
+  "median_best_epoch": 24,
+  "target_epochs": 30,
+  "use_swa": false,
+  "swa_start_epoch": 24,
+  "swa_lr": 0.00015,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "lr": 0.0003,
+  "weight_decay": 0.0003,
+  "pos_weight": 1.494773519163763
+}
